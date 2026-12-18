@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="#000000"
+    android:paddingStart="48dp"
+    android:paddingEnd="48dp">
+
+    <!-- 상단 여백 -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.55" />
+
+    <!-- Yacht + 주사위 -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="4dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Yacht"
+            android:textColor="#FFFFFF"
+            android:textSize="52sp"
+            android:fontFamily="serif" />
+
+        <ImageView
+            android:id="@+id/logoDice"
+            android:layout_width="58dp"
+            android:layout_height="58dp"
+            android:src="@drawable/dice1"
+            android:scaleType="fitCenter"
+            android:contentDescription="로고 주사위"
+            android:layout_marginStart="14dp" />
+
+    </LinearLayout>
+
+    <!-- Dice -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dice"
+        android:textColor="#FFFFFF"
+        android:textSize="52sp"
+        android:fontFamily="serif" />
+
+    <!-- 로고와 버튼 사이 여백 -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.55" />
+
+    <!-- 게임 시작 -->
+    <TextView
+        android:id="@+id/btnGameStart"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:gravity="center"
+        android:text="게임 시작"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:fontFamily="sans"
+        android:background="@drawable/button_outline"
+        android:clickable="true"
+        android:focusable="true"
+        android:layout_marginBottom="8dp" />
+
+    <!-- 기록 확인 -->
+    <TextView
+        android:id="@+id/btnRecords"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:gravity="center"
+        android:text="기록 확인"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:fontFamily="sans"
+        android:background="@drawable/button_outline"
+        android:clickable="true"
+        android:focusable="true"
+        android:layout_marginBottom="8dp" />
+
+    <!-- How to Play -->
+    <TextView
+        android:id="@+id/btnHowToPlay"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:gravity="center"
+        android:text="How to Play"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:fontFamily="sans"
+        android:background="@drawable/button_outline"
+        android:clickable="true"
+        android:focusable="true"
+        android:layout_marginBottom="8dp" />
+
+    <!-- 저장 / 불러오기 -->
+    <TextView
+        android:id="@+id/btnSaveLoad"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:gravity="center"
+        android:text="저장 / 불러오기"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:fontFamily="sans"
+        android:background="@drawable/button_outline"
+        android:clickable="true"
+        android:focusable="true"
+        android:layout_marginBottom="8dp" />
+
+    <!-- 설정 -->
+    <TextView
+        android:id="@+id/btnSettings"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:gravity="center"
+        android:text="설정"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:fontFamily="sans"
+        android:background="@drawable/button_outline"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <!-- 하단 여백 -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.2" />
+
+</LinearLayout>
